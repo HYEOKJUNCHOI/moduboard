@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Soo Board",
+    "slug": "soo-board",
+    "version": "0.1.0",
+    "orientation": "default",
+    "userInterfaceStyle": "dark",
+    "scheme": "sooboard",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "보드판 합성 사진을 찍기 위해 카메라를 사용합니다.",
+        "NSPhotoLibraryUsageDescription": "촬영한 사진을 갤러리에 저장합니다.",
+        "NSPhotoLibraryAddUsageDescription": "촬영한 사진을 갤러리에 저장합니다."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#000000"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        { "cameraPermission": "보드판 합성 사진을 찍기 위해 카메라를 사용합니다." }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "촬영한 사진을 갤러리에 저장합니다.",
+          "savePhotosPermission": "촬영한 사진을 갤러리에 저장합니다.",
+          "isAccessMediaLocationEnabled": false
+        }
+      ]
+    ],
+    "extra": {
+      "firebaseReady": false
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "moduboard-field-app",
+  "version": "0.1.0",
+  "private": true,
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "lint": "expo config --type public",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "~56.0.13",
+    "@expo/vector-icons": "^15.0.2",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-navigation/native": "^7.2.5",
+    "@react-navigation/native-stack": "^7.16.0",
+    "expo": "latest",
+    "expo-camera": "~56.0.7",
+    "expo-file-system": "~56.0.7",
+    "expo-media-library": "~56.0.6",
+    "expo-status-bar": "latest",
+    "moduboard": "file:..",
+    "react": "latest",
+    "react-dom": "^19.2.6",
+    "react-native": "latest",
+    "react-native-safe-area-context": "~5.7.0",
+    "react-native-screens": "4.25.2",
+    "react-native-view-shot": "5.1.0",
+    "react-native-web": "^0.21.2"
+  },
+  "devDependencies": {
+    "@expo/ngrok": "^4.1.3"
+  }
+}
